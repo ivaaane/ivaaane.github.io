@@ -1,4 +1,4 @@
-# sieni's website
+# sieni's archive
 
 Static website built with Hugo :3
 
@@ -26,4 +26,3 @@ The code itself has a MIT license. The content hosted there is all licensed unde
 
 The sitelen pona font [`nasin-nanpa`](https://github.com/ETBCOR/nasin-nanpa) by Ethan.
 
-The [Language Icon](https://languageicon.org/) by Onur Mustak Cobanli.

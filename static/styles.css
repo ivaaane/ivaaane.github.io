@@ -42,7 +42,7 @@ body {
     background-color: var(--bg);
 }
 
-article, header {
+main, section, article, header {
     padding: 3rem;
     padding-bottom: 1rem;
     padding-top: 1rem;
@@ -413,7 +413,7 @@ theme-switch {
     }
 }
 
-@media (prefers-reduced-motion: reduce;) {
+@media (prefers-reduced-motion: reduce) {
     .rainbow {
         a {animation: none !important;}
         a:hover {animation: none !important;}

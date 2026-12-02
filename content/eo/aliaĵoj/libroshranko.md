@@ -17,6 +17,7 @@ details:
 
 | titolo | aŭtoro |
 | ------ | ------ |
+| La Metamorfozo {{<note text="Die Verwandlung">}} | Frank KAFKA |
 | La Galaksia Gvidlibro por Petveturantoj {{<note text="The Hitchhiker's Guide to the Galaxy">}} | Douglas ADAMS |
 | Vortoj de Opotono la Maljuna {{<note text="Paraules d'Opòton el Vell">}} | Avel·lís ARTÍS-GENER |
 | La bildrakonto de sinjoro Esteve {{<note text="L'auca del senjor Esteve">}} | Santiago RUSIÑOL |
@@ -93,9 +94,9 @@ details:
 | titolo | aŭtoro |
 | ------------------------------- | ------------------- |
 | [ĉiu romano el Diskomondo] {{<note text="Discworld">}} | Terry PRATCHETT |
-| Tri regnoj {{<note text="三國演義">}} | 罗贯中 |
 | La tri-korpa problemo {{<note text="三体">}} | 刘慈欣 |
 | Ŝtormo de glavoj {{<note text="A storm of swords">}} | George R.R. MARTIN |
+| Tri regnoj {{<note text="三國演義">}} | 罗贯中 |
 | La taglibroj de la apotekistino {{<note text="薬屋のひとりごと">}} | 日向夏 |
 | Don Kiĥoto el Manĉo {{<note text="Don Quijote de la Mancha">}} | Miguel DE CERVANTES |
 | La Biblio {{<note text="ביבליה / ܟܬܒܐ ܩܕܝܫܐ / Αγία Γραφή">}} |   |
